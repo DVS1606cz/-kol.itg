@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-27T13:05:27.715101",
+    "project_folder": "c:\\Users\\itg\\Desktop\\Nová složka",
+    "project_folder_hash": "a079bd5aacb67de7a7ebd5e06814af000322145baa4b7867fe824e5e7e44700d",
+    "python_executable": "C:\\Users\\itg\\Desktop\\Nová složka\\venv\\Scripts\\python.exe",
+    "python_version": "3.9.6 (tags/v3.9.6:db3ff76, Jun 28 2021, 15:26:21) [MSC v.1929 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "10.129.0.195",
+    "unique_token": "71ab080bb8967b57ee04a0053dec40960db101cbab212251a7caec37661c8139",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+    }
+}
